@@ -1,0 +1,5 @@
+file_writer_path: "/tmp/default_file.txt"
+file_writer_content: "Default content from role"
+file_writer_owner: "root"
+file_writer_group: "root"
+file_writer_mode: "0644"

@@ -1,0 +1,12 @@
+- name: Write file using my_own_module
+  my_own_namespace.yandex_cloud_elk.my_own_module:
+    path: "{{ file_writer_path }}"
+    content: "{{ file_writer_content }}"
+    owner: "{{ file_writer_owner | default(omit) }}"
+    group: "{{ file_writer_group | default(omit) }}"
+    mode: "{{ file_writer_mode | default(omit) }}"
+  register: file_result
+
+- name: Show result
+  ansible.builtin.debug:
+    var: file_result
